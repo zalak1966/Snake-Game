@@ -113,8 +113,6 @@ Watch the Snake Game gameplay recording:
 
 [Click Here to Watch Gameplay](https://drive.google.com/file/d/1WQ1bot0UCN0FHaeSc8Fg4ksQZdrOqBw3/view?usp=drive_link)
 
-*Note: Replace the placeholder with your Google Drive video link.*
-
 ## 👩‍💻 Author
 
 **Zalak Patel**
