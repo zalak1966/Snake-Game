@@ -101,11 +101,11 @@ python main.py
 
 ### Gameplay
 
-![Snake Game Gameplay](screenshots/gameplay.png)
+![Snake Game Gameplay](screenshots/Gameover.png)
 
 ### Game Over
 
-![Snake Game Game Over](screenshots/game_over.png)
+![Snake Game Game Over](screenshots/Gameplay.png)
 
 ## 🎥 Gameplay Video
 
